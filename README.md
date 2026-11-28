@@ -1,6 +1,6 @@
 # Aletheion — Scrying Orb
 
-A scrying orb kept warm by a fire in the Forest of Plastic Trees.
+A scrying orb in the Forest of Plastic Trees.
 
 Open `index.html` in a browser, or visit the GitHub Pages site for this repo.
 
@@ -9,7 +9,6 @@ Open `index.html` in a browser, or visit the GitHub Pages site for this repo.
 - **Scry** — click the orb or press Scry for one glyph from the Glyphic Cybermancy map, with its phonetic, word, and a short reading.
 - **Ask a question** — type a question first; it is shown with the reading and kept only in your browser.
 - **Draw three glyphs** — a three-glyph spread: Assertion → Transformation → Anchoring.
-- **Light the campfire** — warms the orb and lights the fire in the forest.
 - **Copy reading** — copies the latest reading to the clipboard.
 - **Reading history** — past readings are saved in the browser (localStorage, up to 30), with a Clear history button.
 - **Today's glyph** — one deterministic glyph per local date.
@@ -25,5 +24,7 @@ Single file, no tracking, no server, no external dependencies. Works offline.
 Glyphs are drawn from the Glyphic Cybermancy map. The readings on the page are prompts for reflection, not predictions.
 
 ## Version
+
+v0.7.1 — the orb's face is now Alistair's orb in the Forest of Plastic Trees, seen from a wizard's point of view: downscaled to 640px, the breathe animation is transform-only so the page runs smooth again, and the campfire is gone entirely, with the wording up top no longer mentioning a fire. Builds on v0.7.0: the orb's face is Alistair's glyph-ring orb image, embedded in the page.
 
 v0.7.0 — the orb itself is now Alistair's glyph-ring orb image, embedded in the page: same breathe animation and glow, campfire mode warms it. Builds on v0.6.0: readings carry a short sentence again, composed fresh at every draw from the emphasized facet, the glyph's word and the spread role; the fourteen curated v0.2.0 sentences still surface sometimes. The facet emphasis stays a lens, with the full definition always shown alongside.
