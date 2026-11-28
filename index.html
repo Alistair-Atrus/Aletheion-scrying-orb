@@ -353,6 +353,10 @@
     if (facets.length > 1 && g[0] === lastDraw.glyph && facet === lastDraw.facet) {
       facet = facets[(facets.indexOf(facet) + 1) % facets.length];
     }
+    // One map facet ends with a period (🜄Ω); strip it so sentences don't
+    // get a stray full stop mid-sentence. The full definition is still
+    // shown verbatim elsewhere, so nothing is lost.
+    facet = facet.replace(/\.+$/, '');
     let frameIdx = Math.floor(Math.random() * FIELD_FRAMES.length);
     if (frameIdx === lastDraw.frame) frameIdx = (frameIdx + 1) % FIELD_FRAMES.length;
     // The sentence: sometimes a curated line for these fourteen glyphs,
