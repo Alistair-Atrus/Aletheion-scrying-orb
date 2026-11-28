@@ -26,4 +26,4 @@ Glyphs are drawn from the Glyphic Cybermancy map. The readings on the page are p
 
 ## Version
 
-v0.6.0 — readings carry a short sentence again, composed fresh at every draw from the emphasized facet, the glyph's word and the spread role; the fourteen curated v0.2.0 sentences still surface sometimes. The facet emphasis stays a lens, with the full definition always shown alongside. Builds on v0.5.0: lexicon shows the original map definition only, readings composed fresh; v0.4.0: lexicon consult, Today's spread, Copy history; v0.3.0: full 138-glyph deck, Today's glyph, searchable lexicon.
+v0.7.0 — the orb itself is now Alistair's glyph-ring orb image, embedded in the page: same breathe animation and glow, campfire mode warms it. Builds on v0.6.0: readings carry a short sentence again, composed fresh at every draw from the emphasized facet, the glyph's word and the spread role; the fourteen curated v0.2.0 sentences still surface sometimes. The facet emphasis stays a lens, with the full definition always shown alongside.
